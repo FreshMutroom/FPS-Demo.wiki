@@ -1,3 +1,4 @@
-![Forest Ninja](https://imgur.com/a/utkik)
+![](https://i.imgur.com/pJ6K1iL.jpg)
+
 
 Welcome to the FPS-Demo wiki!
